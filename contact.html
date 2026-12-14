@@ -1,10 +1,10 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="stylesheet" href="styles.css">
-<title>Untitled Document</title>
+<title>Contact Page</title>
 </head>
 
 <body id="thetop">
@@ -34,8 +34,8 @@
 	  		<caption><p>Follow my social media pages!</p></caption>
 			<thead>
 			<tr>
-			<th class="col" scope="col col-social">Social</th>
-			<th class="col" scope="col col-handle">Handle</th>
+			<th class="col" scope="col">Social</th>
+			<th class="col" scope="col">Handle</th>
 		</tr>
 		</thead>
 		
@@ -67,31 +67,95 @@
 		
 		<div id="contactform">
 		
-		<form action="mailto:jdevera6@my.smccd.edu" method="POST" enctype="text/plain">
+		<form action="https://api.web3forms.com/submit" method="POST" class="form-main">
+			<input type="hidden" name="access_key" value="34518339-c923-47c5-8d40-60b9a2fb3f75">
 			
-		<p><label for="form_firstname">First Name<br>
-			<input type="text" name="firstname" id="form_firstname">
-			</label>
-		</p>
-		
-		<p><label for="form_lastname">Last Name<br>
-			<input type="text" name="lastname" id="form_lastname">
-			</label>
-		</p>
-		
-		<p><label for="form_email">Email Address<br>
-			<input type="email" name="email" id="form_email">
-			</label>
-		</p>
-		
-		<p><label for="form_message">Send me a message!<br>
-			<textarea name="message" rows="5" cols="40" id="form_message"></textarea>
-			</label>
-		</p>
+			<div class="form-responsive">
+				<div class="form-part form-part-1">
+					<p>
+						<label for="form-fullname">Full Name<br>
+						<input type="text" name="fullname" id="form-fullname" required autocomplete="name">
+						</label>
+					</p>
+				</div>
 			
-			<label for="form_submit">
-			<input type="submit" id="form_submit">
-			</label>
+			
+				<div class="form-part form-part-2">
+					<p>
+						<label for="form-email">Email Address<br>
+						<input type="email" name="email" id="form-email" required autocomplete="email">
+						</label>
+					</p>
+				</div>
+			</div>	
+			
+			<div class="form-part form-part-3">
+				<p>
+					<label for="form-topic">Email Topic?<br>
+						<select name="topic" id="form-topic">
+							<option value="default">Choose your option.</option>
+							<option value="Commission-Inquiry">Art Commission Inquiry</option>
+							<option value="Business-Collaboration">Business Collaboration</option>
+							<option value="Art-Comments">Art Comments/Critique</option>
+							<option value="Other">Other</option>
+						</select>
+					</label>
+				</p>
+			</div>
+			
+			<fieldset class="form-part form-part-4">
+				<legend>Preferred Contact Method?</legend>
+					<label class="contact-form-item" for="contact-email">
+						<input type="radio" id="contact-email" name="contact-method" value="email" checked>
+						<span>Email</span>
+					</label>
+					<label class="contact-form-item" for="contact-discord">
+						<input type="radio" id="contact-discord" name="contact-method" value="discord">
+						<span>Discord</span>
+					</label>
+					<label class="contact-form-item" for="contact-phone">
+						<input type="radio" id="contact-phone" name="contact-method" value="phone">
+						<span>Phone</span>
+					</label>
+			  <label class="contact-form-item" for="contact-twitter-x">
+						<input type="radio" id="contact-twitter-x" name="contact-method" value="twitter-x">
+						<span>Twitter/X</span>
+					</label>
+			</fieldset>
+			
+			<fieldset class="form-part form-part-5">
+					<legend>What are <em>you</em> interested in?</legend>
+					<label class="contact-form-item" for="interest-illustration">
+							<input type="checkbox" id="interest-illustration" name="interests[]" value="illustration">
+							<span>Art, drawing, photos, &amp; Illustration</span>
+					</label>
+					<label class="contact-form-item" for="interest-branding">
+							<input type="checkbox" id="interest-branding" name="interests[]" value="graphics-branding">
+						<span>Graphic Design &amp; Brand Packaging</span>
+					</label>
+						<label class="contact-form-item" for="interest-arcade">
+							<input type="checkbox" id="interest-arcade" name="interests[]" value="arcade">
+							<span>Arcade Floorplanning &amp; Design</span>
+					</label>
+			</fieldset>
+			<div class="form-part form-part-6">	
+				<p>
+					<label for="form-message">Send me a message!<br>
+					<textarea name="message" rows="5" cols="40" id="form-message" required></textarea>
+					</label>
+				</p>
+			</div>
+			
+			<div class="form-part form-actions">
+				<p>
+					<button type="reset" id="form-reset">Reset</button>
+				</p>
+			
+				<p>
+					<button type="submit" id="form-submit">Submit!</button>
+				</p>	
+			</div>
+			
 		</form>
 		
 		</div>
